@@ -68,4 +68,3 @@ student_data$Grade <- ifelse(
 
 print(student_data)
 
-print(student_data)
