@@ -264,6 +264,7 @@ plot(
   col = "blue",
   pch = 19
 )
+
 # SECTION - CORRELATION AND COVARIANCE
 
 # Use built-in iris dataset
@@ -282,7 +283,7 @@ cov(iris[, 1:4])
 cor(iris$Sepal.Length, iris$Petal.Length)
 
 # Correlation plot
-install.packages("corrplot")  # Run only if not installed
+  # Run only if not installed
 library(corrplot)
 
 correlation_matrix <- cor(iris[, 1:4])
